@@ -1,12 +1,19 @@
-### Dynamic WordPress Titles
+## Add theme support
+#### >> Dynamic WordPress Titles
+Remove the <title> tag from your header.
+```
+// Create Proper WordPress Titles
+add_theme_support( 'title-tag' );
+```
+#### >> Featured Images
+```
+add_theme_support( 'post-thumbnails' );
+```
+#### >> Search Form
+```
+add_theme_support( 'html5', array( 'search-form' ) );
+```
 
-    Remove the <title> tag from your header.
-    ```
-    /*
-     * Create Proper WordPress Titles
-     */
-     add_theme_support( 'title-tag' );
-    ```
 ## Navigation Menus
 #### Register Menu and Menus
 ```
@@ -16,7 +23,7 @@ function register_my_menu() {
 }
 
 // Register Menus 
-function register_my_menus() {
+function register_my_menu() {
   register_nav_menus(
     array(
       'header-menu' => __( 'Header Menu' ),
@@ -31,5 +38,13 @@ add_action( 'init', 'register_my_menu' );
 #### Display Menus on Theme
 
 ````
-<?php wp_nav_menu( array( 'theme_location' => 'nav-menu' ) ); ?>
+wp_nav_menu( array( 'theme_location' => 'nav-menu' ) ); 
 ````
+
+#### Different menus for logged-in users
+
+```
+wp_nav_menu( array(
+    'theme_location' => is_user_logged_in() ? 'logged-in-menu' : 'logged-out-menu'
+) );
+```
