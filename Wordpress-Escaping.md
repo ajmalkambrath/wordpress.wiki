@@ -42,16 +42,3 @@ encodes text for use inside a textarea element.
 ```
 
 
-https://www.dit.ie/studyatdit/postgraduate/taughtprogrammes/allcourses/dt540bftcreativedigitalmediamsc.html
-https://www.dit.ie/studyatdit/postgraduate/taughtprogrammes/allcourses/dt9337ftdigitalmarketingmsc.html
-https://www.dit.ie/studyatdit/postgraduate/taughtprogrammes/allcourses/dt540bftmobileandwebapplicationsdesignmsc.html
-
-https://www101.dcu.ie/registry/module_contents.php?function=4&programme=MSDM&yr=2019
-
-https://www.smurfitschool.ie/programmes/masters/mscindigitalmarketing/
-
-http://www.nuigalway.ie/courses/taught-postgraduate-courses/digitalmarketingmsc/#course_why
-https://cbs.de/en/courses/master-degree-courses/digital-marketing/
-https://www.gisma.com/programmes/masters-degrees/marketing-programmes
-https://www.en.uni-muenchen.de/scholars/academic_career_program/index.html
-https://www.mhmk-international.org/master/digital-media-business-ma.html
