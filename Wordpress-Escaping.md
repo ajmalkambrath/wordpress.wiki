@@ -41,7 +41,7 @@ encodes text for use inside a textarea element.
 <textarea><?php echo esc_textarea( $text ); ?></textarea>
 ```
 
-
+```
 Tools used for SEO
 SEMrush
 ahref
@@ -50,3 +50,4 @@ SimilerWeb
 BrightEdge
 Google Search console
 Google analytics
+````
