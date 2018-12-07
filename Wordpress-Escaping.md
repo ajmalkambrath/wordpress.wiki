@@ -42,3 +42,11 @@ encodes text for use inside a textarea element.
 ```
 
 
+Tools used for SEO
+SEMrush
+ahref
+appannie
+SimilerWeb
+BrightEdge
+Google Search console
+Google analytics
